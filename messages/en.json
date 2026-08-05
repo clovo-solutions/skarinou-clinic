@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "title": "Skárinou Veterinary — The future of veterinary care in Cyprus",
+    "description": "A modern veterinary clinic in Skárinou, Larnaca. Compassionate doctors, advanced diagnostics and 24/7 emergency care for the pets you love.",
+    "ogTitle": "Skárinou Veterinary — Premium care for the pets you love",
+    "ogDescription": "Vaccinations, surgery, diagnostics and 24/7 emergency care in Skárinou, Cyprus. Book an appointment today."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "team": "Our Team",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "book": "Book Appointment",
+    "menu": "Menu",
+    "close": "Close menu",
+    "products": "Shop"
+  },
+  "hero": {
+    "badge": "Now welcoming new patients in Larnaca",
+    "wordmark": "Skárinou",
+    "wordmarkSuffix": "Clinic",
+    "subheadline": "The future of veterinary care is here.",
+    "description": "Combining cutting-edge diagnostics with heart-led care so the pets you love live longer, healthier lives.",
+    "ctaPrimary": "Book an appointment",
+    "ctaSecondary": "Explore services",
+    "statCaption": "Healthy pets treated with love and professional care",
+    "imageAltHero": "A grey cat and a Weimaraner dog sitting side by side",
+    "coverImageAlt": "A golden retriever puppy",
+    "scrollHint": "Scroll to explore",
+    "floatingCareLabel": "Emergency line open",
+    "floatingCareValue": "24 / 7"
+  },
+  "stats": {
+    "experience": {
+      "label": "Years of experience"
+    },
+    "pets": {
+      "label": "Happy pets treated"
+    },
+    "emergency": {
+      "label": "Emergency care"
+    }
+  },
+  "trusted": {
+    "heading": "Trusted by leading associations, insurers and pet-care partners",
+    "items": {
+      "fecava": "FECAVA",
+      "wsava": "WSAVA",
+      "petplan": "PetPlan",
+      "royalcanin": "Royal Canin",
+      "hills": "Hill's",
+      "idexx": "IDEXX",
+      "cyvet": "Cyprus Vet Assoc."
+    }
+  },
+  "pulse": {
+    "text": "Watching over every heartbeat — 24/7"
+  },
+  "about": {
+    "eyebrow": "About us",
+    "headline": "<hl>Innovative tech</hl> meets deep expertise. We proudly provide <hl>advanced diagnostics</hl> for pets, ensuring a <hl>longer, healthier life</hl>.",
+    "imageAlt": "A happy white poodle wearing a lime green sweater",
+    "stats": {
+      "expert": {
+        "label": "expert diagnostics"
+      },
+      "experience": {
+        "label": "years of experience"
+      },
+      "pets": {
+        "label": "healthy pets"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "headline": "Everything your pet needs, all in one",
+    "intro": "We go beyond basic care — we treat every pet like family. Our team are true animal lovers, trained to keep every visit safe, calm and genuinely compassionate.",
+    "reviewsValue": "500+",
+    "reviewsLabel": "five-star reviews from local pet owners",
+    "feature": "From routine wellness to advanced surgery, everything your companion needs lives under one roof — no referrals, no runaround, just calm expert care.",
+    "readMore": "Read more",
+    "community": "Join our community",
+    "imageVetAlt": "A veterinarian listening to a golden retriever's heart",
+    "imageCommunityAlt": "A happy golden retriever puppy",
+    "cta": "Learn more",
+    "items": {
+      "vaccinations": {
+        "title": "Vaccinations",
+        "description": "Tailored vaccination plans that protect your pet at every life stage."
+      },
+      "surgery": {
+        "title": "Surgery",
+        "description": "Soft-tissue and orthopaedic procedures in a fully sterile theatre."
+      },
+      "dental": {
+        "title": "Dental Care",
+        "description": "Scaling, polishing and dental surgery for pain-free, healthy smiles."
+      },
+      "diagnostics": {
+        "title": "Diagnostics",
+        "description": "Digital X-ray and ultrasound for fast, accurate answers."
+      },
+      "laboratory": {
+        "title": "Laboratory",
+        "description": "In-house bloodwork and analysis with same-visit results."
+      },
+      "emergency": {
+        "title": "Emergency",
+        "description": "24/7 urgent care with a doctor always reachable by phone."
+      },
+      "microchipping": {
+        "title": "Microchipping",
+        "description": "Quick, permanent identification registered across the EU."
+      },
+      "grooming": {
+        "title": "Grooming",
+        "description": "Spa-grade grooming that keeps coats and skin in great shape."
+      },
+      "certificates": {
+        "title": "Health Certificates",
+        "description": "Travel and export documentation handled end to end."
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "Why choose us",
+    "title": "Every detail, considered.",
+    "lead": "The small things that make a clinic feel effortless — engineered into everything we do.",
+    "items": {
+      "veterinarians": {
+        "title": "Experienced veterinarians",
+        "text": "A senior team with decades of combined experience across surgery, dermatology and internal medicine — the specialists other clinics refer to."
+      },
+      "equipment": {
+        "title": "Modern equipment",
+        "text": "Digital imaging and in-house labs for faster, more accurate care."
+      },
+      "emergency": {
+        "title": "Emergency service",
+        "text": "A vet on call, day and night, all year round."
+      },
+      "records": {
+        "title": "Digital records",
+        "text": "Your pet's full history, one secure tap away."
+      },
+      "compassion": {
+        "title": "Compassionate staff",
+        "text": "Gentle handling that keeps anxious pets calm."
+      },
+      "affordable": {
+        "title": "Affordable care",
+        "text": "Transparent pricing with no surprises."
+      }
+    }
+  },
+  "team": {
+    "eyebrow": "Our dream team",
+    "title": "The people your pet will love.",
+    "lead": "A small, close-knit team who treat every animal — and every owner — like family.",
+    "members": {
+      "nikulina": {
+        "name": "Dr Anna Nikulina",
+        "role": "Veterinary Doctor",
+        "specialty": "20 years of practice",
+        "bio": "A graduate of the Veterinary Moscow Academy, Anna has practised for almost 20 years. Since 2019 she has run her own well-known clinic here in Skárinou."
+      },
+      "daria": {
+        "name": "Daria",
+        "role": "Veterinary Assistant",
+        "specialty": "Care & appointments",
+        "bio": "With the clinic almost from the start, Daria helps Dr Anna run it and care for patients — handling appointments, looking after animals and answering a hundred other questions."
+      },
+      "natalia": {
+        "name": "Natalia",
+        "role": "Professional Groomer",
+        "specialty": "Grooming & coat care",
+        "bio": "A certified professional groomer, Natalia keeps every coat looking its best and gives great advice on your pet's care — and she makes the best coffee in Cyprus."
+      },
+      "anna": {
+        "name": "Anna",
+        "role": "Care & Hospitality",
+        "specialty": "Comfort & hospitality",
+        "bio": "Anna keeps the clinic clean, calm and welcoming, looks after our animals and earliest visitors, and keeps the whole team going with home-made food."
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Inside the clinic",
+    "title": "Moments from our day.",
+    "lead": "A calm, bright space designed to put pets — and people — at ease.",
+    "openLabel": "Open image",
+    "closeLabel": "Close",
+    "prevLabel": "Previous image",
+    "nextLabel": "Next image"
+  },
+  "testimonials": {
+    "eyebrow": "Loved by owners",
+    "title": "Trusted across Larnaca.",
+    "lead": "Real words from the families who bring us their companions.",
+    "ratingLabel": "5 out of 5 stars",
+    "prevLabel": "Previous testimonial",
+    "nextLabel": "Next testimonial",
+    "items": {
+      "maria": {
+        "name": "Maria K.",
+        "pet": "Owner of Bella",
+        "quote": "The calmest vet visit we've ever had. They explained everything and Bella actually wagged her tail on the way out."
+      },
+      "dimitris": {
+        "name": "Dimitris P.",
+        "pet": "Owner of Rocky",
+        "quote": "Called at 2am with an emergency and a doctor answered immediately. They may have saved Rocky's life."
+      },
+      "elena": {
+        "name": "Elena V.",
+        "pet": "Owner of Miso",
+        "quote": "Genuinely premium — from the space to the follow-up messages. It feels like Apple designed a vet clinic."
+      },
+      "yiannis": {
+        "name": "Yiannis M.",
+        "pet": "Owner of Luna",
+        "quote": "Transparent pricing and zero pressure. I finally trust the advice I'm given about my dog."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Questions, answered.",
+    "lead": "Everything you might want to know before your first visit.",
+    "items": {
+      "hours": {
+        "q": "What are your opening hours?",
+        "a": "We're open Monday to Friday 08:00–20:00 and Saturday 09:00–15:00. Our emergency line is available 24/7, every day of the year."
+      },
+      "emergency": {
+        "q": "Do you handle emergencies?",
+        "a": "Yes. A veterinarian is always on call. For urgent situations, call our emergency line and we'll guide you immediately or ask you to come straight in."
+      },
+      "insurance": {
+        "q": "Do you work with pet insurance?",
+        "a": "We work with all major pet insurers and provide detailed invoices and documentation to make your claims effortless."
+      },
+      "firstVisit": {
+        "q": "What should I bring to my first visit?",
+        "a": "Any previous medical records, your pet's vaccination booklet, and a list of current medications. If you have them, that's plenty."
+      },
+      "languages": {
+        "q": "Which languages do you speak?",
+        "a": "Our team consults comfortably in English, Greek and Russian, so you'll always be understood."
+      },
+      "payment": {
+        "q": "What payment methods do you accept?",
+        "a": "Cash, all major cards and contactless payments. We share clear pricing before any non-urgent treatment begins."
+      }
+    }
+  },
+  "booking": {
+    "eyebrow": "Book a visit",
+    "title": "Let's get your companion booked in.",
+    "lead": "Tell us a little about your pet and we'll confirm your appointment within one business day.",
+    "phoneLabelShort": "Call the clinic",
+    "whatsappLabel": "WhatsApp us",
+    "form": {
+      "name": "Your name",
+      "namePlaceholder": "Maria Georgiou",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+357 …",
+      "petType": "Type of pet",
+      "petTypeOptions": {
+        "dog": "Dog",
+        "cat": "Cat",
+        "other": "Other"
+      },
+      "service": "Service needed",
+      "message": "How can we help?",
+      "messagePlaceholder": "Tell us what's going on…",
+      "submit": "Request appointment",
+      "submitting": "Sending…",
+      "success": "Thank you! We'll be in touch within one business day.",
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email address"
+    }
+  },
+  "footer": {
+    "tagline": "Premium veterinary care in the heart of Larnaca.",
+    "contactTitle": "Contact",
+    "hoursTitle": "Opening hours",
+    "exploreTitle": "Explore",
+    "newsletterTitle": "Stay in the loop",
+    "newsletterText": "Seasonal pet-care tips and clinic news. No spam, ever.",
+    "newsletterPlaceholder": "Your email",
+    "newsletterCta": "Subscribe",
+    "newsletterSuccess": "You're subscribed — welcome!",
+    "weekdays": "Mon–Fri",
+    "weekdaysHours": "08:00 – 20:00",
+    "saturday": "Saturday",
+    "saturdayHours": "09:00 – 15:00",
+    "sunday": "Sunday",
+    "sundayHours": "Emergency only",
+    "emergencyNote": "Emergency line open 24/7",
+    "mapTitle": "Find us",
+    "mapLabel": "Map showing the clinic location in Skárinou, Larnaca",
+    "rights": "All rights reserved.",
+    "madeWith": "Designed for the pets of Larnaca."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "el": "Ελληνικά",
+    "ru": "Русский"
+  },
+  "products": {
+    "eyebrow": "Clinic shop",
+    "title": "Popular in our shop",
+    "lead": "Vet-approved food, supplements and essentials — the same brands we trust in the clinic.",
+    "seeAll": "See all products",
+    "addToCart": "Add",
+    "popular": "Popular",
+    "currency": "€",
+    "pageEyebrow": "Shop",
+    "pageTitle": "Everything for home, vet-approved.",
+    "pageLead": "The food, supplements and essentials we hand-pick for the pets in our care.",
+    "filterAll": "All",
+    "empty": "No products in this category yet.",
+    "categories": {
+      "food": "Food",
+      "supplements": "Supplements",
+      "grooming": "Grooming",
+      "toys": "Toys",
+      "accessories": "Accessories"
+    }
+  }
+}

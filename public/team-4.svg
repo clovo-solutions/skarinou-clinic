@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#ECECEA"/>
+  <!-- apron top -->
+  <path d="M40 500 C40 402 112 344 200 344 C288 344 360 402 360 500 Z" fill="#E0B24E"/>
+  <!-- apron bib panel -->
+  <path d="M162 500 L162 374 Q200 358 238 374 L238 500 Z" fill="#EAC777"/>
+  <!-- neck -->
+  <rect x="180" y="252" width="40" height="96" rx="20" fill="#F0C9A2"/>
+  <!-- v-neck notch -->
+  <path d="M182 347 L200 378 L218 347 Z" fill="#E0B24E"/>
+  <!-- hair back -->
+  <path d="M118 208 C118 118 154 86 200 86 C246 86 282 118 282 208 C282 292 270 332 252 348 L148 348 C130 332 118 292 118 208 Z" fill="#C79A5B"/>
+  <!-- ears -->
+  <circle cx="128" cy="205" r="12" fill="#F0C9A2"/>
+  <circle cx="272" cy="205" r="12" fill="#F0C9A2"/>
+  <!-- head -->
+  <circle cx="200" cy="200" r="72" fill="#F0C9A2"/>
+  <!-- fringe (center part) -->
+  <path d="M126 196 C134 120 170 90 200 90 C230 90 266 120 274 196 C250 158 225 148 200 160 C175 148 150 158 126 196 Z" fill="#C79A5B"/>
+  <path d="M200 92 L200 150" stroke="#B0863F" stroke-width="4" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="179" cy="200" r="5.5" fill="#0A0A0A"/>
+  <circle cx="221" cy="200" r="5.5" fill="#0A0A0A"/>
+  <!-- smile -->
+  <path d="M183 226 Q200 244 217 226" stroke="#0A0A0A" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

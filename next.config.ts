@@ -9,7 +9,11 @@ const nextConfig: NextConfig = {
   // races with Next's rapid writes/deletes in the build dir and evicts files
   // mid-build (causing intermittent "missing manifest / page.js" errors). The
   // ".nosync" suffix tells iCloud to skip this folder entirely.
-  distDir: ".next.nosync",
+  //
+  // Only apply this locally: CI/Vercel have no iCloud, and Vercel's Next.js
+  // builder expects the default ".next" output dir — a custom distDir makes it
+  // fail with 'output directory ".next" was not found'.
+  distDir: process.env.VERCEL || process.env.CI ? ".next" : ".next.nosync",
   // Pin the tracing root to this project (a stray lockfile in $HOME otherwise
   // makes Next.js infer the wrong workspace root).
   outputFileTracingRoot: __dirname,

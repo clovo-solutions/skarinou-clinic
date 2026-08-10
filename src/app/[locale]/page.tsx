@@ -62,7 +62,7 @@ export default async function HomePage({
         closes: "15:00",
       },
     ],
-    sameAs: [site.social.instagram, site.social.facebook, site.social.linkedin],
+    sameAs: [site.social.instagram, site.social.facebook],
   };
 
   return (

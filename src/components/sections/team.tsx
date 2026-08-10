@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Instagram, Linkedin, Mail } from "lucide-react";
+import { Instagram, Mail } from "lucide-react";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Stagger, StaggerItem } from "@/components/motion/reveal";
 import { TEAM, type TeamMember } from "@/lib/data";
@@ -29,7 +29,7 @@ function MemberCard({ member }: { member: TeamMember }) {
             {t(`members.${member.key}.bio`)}
           </p>
           <div className="mt-4 flex translate-y-4 gap-2 transition-transform delay-75 duration-500 group-hover:translate-y-0">
-            {[Instagram, Linkedin, Mail].map((Icon, i) => (
+            {[Instagram, Mail].map((Icon, i) => (
               <a
                 key={i}
                 href="#contact"

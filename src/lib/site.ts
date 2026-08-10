@@ -21,9 +21,9 @@ export const site = {
     query: "Veterinary Clinic Skarinou, Kiki Efthymiou 2B, Skarinou, Larnaca 7731, Cyprus",
   },
   social: {
-    instagram: "https://instagram.com",
-    facebook: "https://facebook.com",
-    linkedin: "https://linkedin.com",
+    instagram: "https://www.instagram.com/skarinou_vet/",
+    facebook:
+      "https://www.facebook.com/p/Veterinary-clinic-skarinou-100057530585871/",
   },
 } as const;
 

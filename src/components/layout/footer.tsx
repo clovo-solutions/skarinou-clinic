@@ -9,7 +9,6 @@ import {
   Clock,
   Instagram,
   Facebook,
-  Linkedin,
   Check,
   ArrowRight,
 } from "lucide-react";
@@ -23,7 +22,6 @@ import { cn } from "@/lib/utils";
 const SOCIALS = [
   { icon: Instagram, href: site.social.instagram, label: "Instagram" },
   { icon: Facebook, href: site.social.facebook, label: "Facebook" },
-  { icon: Linkedin, href: site.social.linkedin, label: "LinkedIn" },
 ];
 
 export function Footer() {
@@ -110,7 +108,7 @@ export function Footer() {
         </div>
 
         {/* Middle: link columns + map */}
-        <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-3">
           {/* Explore */}
           <div>
             <h4 className="text-sm font-semibold uppercase tracking-widest text-white/40">
@@ -190,38 +188,6 @@ export function Footer() {
               <Clock className="h-3.5 w-3.5" aria-hidden />
               {t("emergencyNote")}
             </p>
-          </div>
-
-          {/* Map */}
-          <div>
-            <h4 className="text-sm font-semibold uppercase tracking-widest text-white/40">
-              {t("mapTitle")}
-            </h4>
-            <div
-              role="img"
-              aria-label={t("mapLabel")}
-              className="relative mt-4 h-40 overflow-hidden rounded-3xl bg-white/5 ring-1 ring-white/10"
-            >
-              {/* Stylised map grid — self-contained, no external request. */}
-              <div
-                className="absolute inset-0 opacity-30"
-                style={{
-                  backgroundImage:
-                    "linear-gradient(rgba(255,255,255,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.15) 1px, transparent 1px)",
-                  backgroundSize: "26px 26px",
-                }}
-              />
-              <div className="absolute left-1/2 top-1/2 h-16 w-16 -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-blue/40 blur-xl" />
-              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
-                <span className="relative flex h-4 w-4">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-lime opacity-60" />
-                  <MapPin
-                    className="relative h-8 w-8 -translate-x-2 -translate-y-2 fill-brand-lime text-ink"
-                    aria-hidden
-                  />
-                </span>
-              </div>
-            </div>
           </div>
         </div>
 

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useRef } from "react";
 import { useTranslations } from "next-intl";
 import { motion, useScroll, useTransform, useReducedMotion } from "framer-motion";
-import { ArrowRight, PawPrint } from "lucide-react";
+import { ArrowRight, PawPrint, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Magnetic } from "@/components/motion/magnetic";
 import { Counter } from "@/components/motion/counter";
@@ -21,6 +21,13 @@ const TOP_FADE = {
   WebkitMaskImage: "linear-gradient(to bottom, transparent 0, #000 72px)",
   maskImage: "linear-gradient(to bottom, transparent 0, #000 72px)",
 } as const;
+
+// A few happy patients for the social-proof avatar stack under the stat.
+const HERO_PETS = [
+  "/golden-lambrador.png",
+  "/dog-with-green-pullover.png",
+  "/cat-dog-hero.png",
+] as const;
 
 /**
  * Full-width blue pitch. The oversized cat-and-dog photo bleeds into the
@@ -59,21 +66,19 @@ export function Hero() {
           right edge and never sprawls on ultra-wide screens; parallax still
           lets the head exit the top edge. */}
       <div className="pointer-events-none absolute inset-0 z-0 hidden lg:block">
-        <div className="relative mx-auto h-full w-full max-w-edge">
-          <motion.div
-            style={{ y: petsY, ...TOP_FADE }}
-            className="absolute -top-[5rem] bottom-0 right-0 w-[75%] xl:w-[67%]"
-          >
-            <Image
-              src="/cat-dog-hero.png"
-              alt={t("imageAltHero")}
-              fill
-              priority
-              sizes="(min-width: 1344px) 820px, 58vw"
-              className="object-cover object-bottom"
-            />
-          </motion.div>
-        </div>
+        <motion.div
+          style={{ y: petsY, ...TOP_FADE }}
+          className="absolute bottom-0 right-0 aspect-[3/2] w-[64%] xl:w-[60%] 2xl:w-[56%]"
+        >
+          <Image
+            src="/cat-dog-hero.png"
+            alt={t("imageAltHero")}
+            fill
+            priority
+            sizes="(min-width: 1536px) 56vw, (min-width: 1280px) 60vw, 64vw"
+            className="object-cover object-bottom"
+          />
+        </motion.div>
       </div>
 
       <div className="container-edge relative z-10 py-14 sm:py-20 lg:py-24">
@@ -102,7 +107,7 @@ export function Hero() {
                 href="#contact"
                 variant="ghost"
                 size="lg"
-                className="text-white hover:bg-white/10"
+                className="bg-white/10 text-white ring-1 ring-inset ring-white/20 hover:bg-white/20"
               >
                 <PawPrint className="h-5 w-5" aria-hidden />
                 {t("ctaPrimary")}
@@ -110,14 +115,60 @@ export function Hero() {
             </div>
           </Reveal>
 
-          {/* Stat — inline beneath the CTAs. */}
+          {/* Social-proof stat — inline beneath the CTAs. */}
           <Reveal variant="up" delay={0.28}>
-            <div className="mt-9 flex items-center gap-4 border-t border-white/15 pt-6">
-              <div className="text-4xl font-extrabold tracking-tight text-white">
-                <Counter value={STATS[1].value} suffix={STATS[1].suffix} />
+            <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-5 border-t border-white/15 pt-6">
+              <div>
+                <div className="flex items-baseline gap-0.5">
+                  <span className="text-5xl font-extrabold tracking-tight text-white">
+                    <Counter value={STATS[1].value} />
+                  </span>
+                  <span className="text-4xl font-extrabold text-brand-lime">
+                    {STATS[1].suffix}
+                  </span>
+                </div>
+                <p className="mt-1 text-sm font-medium text-white/70">
+                  {tStats("pets.label")}
+                </p>
               </div>
-              <div className="max-w-[9rem] text-sm leading-snug text-white/70">
-                {tStats("pets.label")}
+
+              <div className="flex flex-col gap-2">
+                <div className="flex -space-x-3">
+                  {HERO_PETS.map((src) => (
+                    <span
+                      key={src}
+                      className="relative h-10 w-10 overflow-hidden rounded-full ring-2 ring-brand-blue"
+                    >
+                      <Image
+                        src={src}
+                        alt=""
+                        fill
+                        sizes="40px"
+                        className="object-cover"
+                      />
+                    </span>
+                  ))}
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-brand-lime text-ink ring-2 ring-brand-blue">
+                    <PawPrint className="h-4 w-4" aria-hidden />
+                  </span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span
+                    className="flex gap-0.5"
+                    aria-label="5 out of 5 stars"
+                  >
+                    {Array.from({ length: 5 }).map((_, i) => (
+                      <Star
+                        key={i}
+                        className="h-3.5 w-3.5 fill-brand-lime text-brand-lime"
+                        aria-hidden
+                      />
+                    ))}
+                  </span>
+                  <span className="text-xs font-medium text-white/70">
+                    {tStats("pets.trust")}
+                  </span>
+                </div>
               </div>
             </div>
           </Reveal>

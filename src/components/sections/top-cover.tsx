@@ -14,7 +14,7 @@ function LimeDotI() {
       ı
       <span
         aria-hidden
-        className="absolute left-1/2 top-[0.16em] h-[0.15em] w-[0.15em] -translate-x-1/2 rounded-full bg-brand-lime"
+        className="absolute left-[calc(50%_+_0.021em)] top-[0.117em] h-[0.13em] w-[0.13em] -translate-x-1/2 rounded-full bg-brand-lime"
       />
     </span>
   );

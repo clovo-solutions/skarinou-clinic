@@ -3,19 +3,23 @@ export const site = {
   name: "Skárinou Veterinary",
   shortName: "Skárinou Vet",
   url: "https://skarinou-vet.example.com",
-  phoneDisplay: "+357 24 000 000",
-  phoneHref: "+35724000000",
-  whatsappHref: "+35799000000",
+  phoneDisplay: "+357 99 920829",
+  phoneHref: "+35799920829",
+  whatsappHref: "+35799920829",
   email: "hello@skarinou-vet.cy",
   address: {
-    street: "Old Skárinou Road 12",
+    street: "Kiki Efthymiou 2B",
     locality: "Skárinou",
     region: "Larnaca",
     country: "Cyprus",
-    postalCode: "7737",
+    postalCode: "7731",
   },
   // Larnaca, Cyprus coordinates (approx. Skárinou village).
   geo: { lat: 34.8167, lng: 33.3667 },
+  // Exact Google listing — used for the embedded map and directions link.
+  maps: {
+    query: "Veterinary Clinic Skarinou, Kiki Efthymiou 2B, Skarinou, Larnaca 7731, Cyprus",
+  },
   social: {
     instagram: "https://instagram.com",
     facebook: "https://facebook.com",

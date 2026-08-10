@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useForm } from "react-hook-form";
 import { motion } from "framer-motion";
-import { Phone, MessageCircle, Check, Send, PawPrint } from "lucide-react";
+import { Phone, MessageCircle, Check, Send, PawPrint, MapPin } from "lucide-react";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
 import { CircularBadge } from "@/components/ui/circular-badge";
@@ -101,6 +101,31 @@ export function Booking() {
                       {site.whatsappHref}
                     </span>
                   </span>
+                </a>
+              </div>
+
+              {/* Embedded Google map of the real clinic location */}
+              <div className="group relative mt-6 overflow-hidden rounded-3xl ring-1 ring-white/20">
+                <iframe
+                  title={t("mapTitle")}
+                  src={`https://www.google.com/maps?q=${encodeURIComponent(
+                    site.maps.query,
+                  )}&hl=en&z=15&output=embed`}
+                  className="block h-56 w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  allowFullScreen
+                />
+                <a
+                  href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+                    site.maps.query,
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3.5 py-2 text-xs font-semibold text-ink shadow-lift backdrop-blur-sm transition-colors hover:bg-white"
+                >
+                  <MapPin className="h-3.5 w-3.5 text-brand-blue" aria-hidden />
+                  {t("directions")}
                 </a>
               </div>
             </div>

@@ -28,15 +28,24 @@ export function TrustedBy() {
             "linear-gradient(to right, transparent, black 12%, black 88%, transparent)",
         }}
       >
-        <div className="flex w-max animate-marquee items-center gap-14 pr-14 group-hover:[animation-play-state:paused]">
-          {[...items, ...items].map((key, i) => (
-            <span
-              key={`${key}-${i}`}
-              className="select-none whitespace-nowrap text-2xl font-extrabold tracking-tight text-ink/25 transition-colors duration-300 hover:text-ink/60"
-              aria-hidden={i >= items.length}
+        <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused]">
+          {/* Two identical groups: the track is exactly 2× one group wide, so
+              translateX(-50%) lands one full group over — a seamless loop. */}
+          {[0, 1].map((dup) => (
+            <div
+              key={dup}
+              className="flex items-center gap-14 pr-14"
+              aria-hidden={dup === 1}
             >
-              {t(`items.${key}`)}
-            </span>
+              {items.map((key) => (
+                <span
+                  key={key}
+                  className="select-none whitespace-nowrap text-2xl font-extrabold tracking-tight text-ink/25 transition-colors duration-300 hover:text-ink/60"
+                >
+                  {t(`items.${key}`)}
+                </span>
+              ))}
+            </div>
           ))}
         </div>
       </div>

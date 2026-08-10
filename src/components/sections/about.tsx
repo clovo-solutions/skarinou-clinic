@@ -9,17 +9,46 @@ import {
   useTransform,
   useReducedMotion,
 } from "framer-motion";
+import { Activity, Award, HeartPulse, type LucideIcon } from "lucide-react";
 import { Reveal, Stagger, StaggerItem } from "@/components/motion/reveal";
 import { Counter } from "@/components/motion/counter";
+import { cn } from "@/lib/utils";
 
-/** A single oversized blue stat with a small caption, as in the reference. */
-function Stat({ value, label }: { value: ReactNode; label: string }) {
+/**
+ * A single stat: an accent icon chip, the oversized blue figure and a caption.
+ * Hairline dividers (from `sm` up) group the three into an editorial band; the
+ * lime accent is reserved for the "healthy pets" heart so it stays meaningful.
+ */
+function Stat({
+  icon: Icon,
+  value,
+  label,
+  accent = "blue",
+}: {
+  icon: LucideIcon;
+  value: ReactNode;
+  label: string;
+  accent?: "blue" | "lime";
+}) {
+  const isLime = accent === "lime";
   return (
-    <StaggerItem>
-      <div className="text-4xl font-extrabold leading-none tracking-tight text-brand-blue sm:text-5xl">
-        {value}
+    <StaggerItem className="group flex flex-col gap-4 sm:[&:not(:first-child)]:border-l sm:[&:not(:first-child)]:border-ink/10 sm:[&:not(:first-child)]:pl-6 lg:[&:not(:first-child)]:pl-8">
+      <span
+        className={cn(
+          "inline-flex h-10 w-10 items-center justify-center rounded-full ring-1 transition-colors duration-300",
+          isLime
+            ? "bg-brand-lime/25 text-ink ring-brand-lime/50 group-hover:bg-brand-lime"
+            : "bg-brand-blue/10 text-brand-blue ring-brand-blue/15 group-hover:bg-brand-blue group-hover:text-white",
+        )}
+      >
+        <Icon className="h-5 w-5" aria-hidden />
+      </span>
+      <div>
+        <div className="text-4xl font-extrabold leading-none tracking-tight text-ink sm:text-5xl">
+          {value}
+        </div>
+        <div className="mt-2 text-sm font-medium text-muted">{label}</div>
       </div>
-      <div className="mt-2 text-sm text-muted">{label}</div>
     </StaggerItem>
   );
 }
@@ -95,13 +124,23 @@ export function About() {
                 </h2>
               </Reveal>
 
-              <Stagger className="mt-10 grid grid-cols-3 gap-4 sm:gap-8">
-                <Stat value="24/7" label={t("stats.expert.label")} />
+              <Stagger className="mt-10 grid grid-cols-3 gap-4 border-t border-ink/10 pt-8 sm:gap-6">
                 <Stat
+                  icon={Activity}
+                  value="24/7"
+                  label={t("stats.expert.label")}
+                />
+                <Stat
+                  icon={Award}
                   value={<Counter value={15} suffix="+" />}
                   label={t("stats.experience.label")}
                 />
-                <Stat value="12,5K+" label={t("stats.pets.label")} />
+                <Stat
+                  icon={HeartPulse}
+                  value="12,5K+"
+                  label={t("stats.pets.label")}
+                  accent="lime"
+                />
               </Stagger>
             </div>
           </div>

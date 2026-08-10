@@ -23,50 +23,7 @@ export function Services() {
     <section id="services" className="scroll-mt-28 py-16 sm:py-24">
       <div className="container-edge">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-          {/* LEFT — the clinical photo, on its own, with a social-proof overlay */}
-          <Reveal variant="scale" className="relative">
-            <div className="relative aspect-[3/4] overflow-hidden rounded-[2rem] shadow-card ring-1 ring-ink/5">
-              <Image
-                src="/vet-examines-cat.png"
-                alt={t("imageVetAlt")}
-                fill
-                sizes="(max-width: 1024px) 100vw, 560px"
-                className="object-cover object-center"
-              />
-            </div>
-
-            {/* Floating social-proof card */}
-            <div className="absolute -bottom-6 -left-3 flex items-center gap-4 rounded-3xl bg-white p-4 shadow-lift ring-1 ring-ink/5 sm:-left-6 sm:p-5">
-              <div className="flex items-center">
-                {AVATARS.map((src, i) => (
-                  <span
-                    key={i}
-                    className={`relative h-10 w-10 overflow-hidden rounded-full bg-background ring-4 ring-white ${
-                      i > 0 ? "-ml-3" : ""
-                    }`}
-                  >
-                    <Image src={src} alt="" fill sizes="40px" className="object-cover" />
-                  </span>
-                ))}
-              </div>
-              <div>
-                <div className="flex gap-0.5" aria-hidden>
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star
-                      key={i}
-                      className="h-3.5 w-3.5 fill-brand-lime text-brand-lime"
-                    />
-                  ))}
-                </div>
-                <p className="mt-1 text-sm font-semibold text-ink">
-                  <span className="text-brand-blue">{t("reviewsValue")}</span>{" "}
-                  <span className="text-muted">{t("reviewsLabel")}</span>
-                </p>
-              </div>
-            </div>
-          </Reveal>
-
-          {/* RIGHT — heading, intro, the services, and the CTA, grouped together */}
+          {/* LEFT — heading, intro, the services, and the CTA, grouped together */}
           <div>
             <Reveal variant="fade">
               <span className="eyebrow">
@@ -117,6 +74,49 @@ export function Services() {
               </Magnetic>
             </Reveal>
           </div>
+
+          {/* RIGHT — the clinical photo, on its own, with a social-proof overlay */}
+          <Reveal variant="scale" className="relative">
+            <div className="relative aspect-[3/4] overflow-hidden rounded-[2rem] shadow-card ring-1 ring-ink/5">
+              <Image
+                src="/vet-examines-cat.png"
+                alt={t("imageVetAlt")}
+                fill
+                sizes="(max-width: 1024px) 100vw, 560px"
+                className="object-cover object-center"
+              />
+            </div>
+
+            {/* Floating social-proof card */}
+            <div className="absolute -bottom-6 -right-3 flex items-center gap-4 rounded-3xl bg-white p-4 shadow-lift ring-1 ring-ink/5 sm:-right-6 sm:p-5">
+              <div className="flex items-center">
+                {AVATARS.map((src, i) => (
+                  <span
+                    key={i}
+                    className={`relative h-10 w-10 overflow-hidden rounded-full bg-background ring-4 ring-white ${
+                      i > 0 ? "-ml-3" : ""
+                    }`}
+                  >
+                    <Image src={src} alt="" fill sizes="40px" className="object-cover" />
+                  </span>
+                ))}
+              </div>
+              <div>
+                <div className="flex gap-0.5" aria-hidden>
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star
+                      key={i}
+                      className="h-3.5 w-3.5 fill-brand-lime text-brand-lime"
+                    />
+                  ))}
+                </div>
+                <p className="mt-1 text-sm font-semibold text-ink">
+                  <span className="text-brand-blue">{t("reviewsValue")}</span>{" "}
+                  <span className="text-muted">{t("reviewsLabel")}</span>
+                </p>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </div>
     </section>

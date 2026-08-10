@@ -39,7 +39,8 @@
       "label": "Years of experience"
     },
     "pets": {
-      "label": "Happy pets treated"
+      "label": "Happy pets treated",
+      "trust": "Loved by pet parents across Cyprus"
     },
     "emergency": {
       "label": "Emergency care"
@@ -80,7 +81,7 @@
     "eyebrow": "What we do",
     "headline": "Everything your pet needs, all in one",
     "intro": "We go beyond basic care — we treat every pet like family. Our team are true animal lovers, trained to keep every visit safe, calm and genuinely compassionate.",
-    "reviewsValue": "500+",
+    "reviewsValue": "100+",
     "reviewsLabel": "five-star reviews from local pet owners",
     "feature": "From routine wellness to advanced surgery, everything your companion needs lives under one roof — no referrals, no runaround, just calm expert care.",
     "readMore": "Read more",
@@ -200,31 +201,37 @@
   },
   "testimonials": {
     "eyebrow": "Loved by owners",
-    "title": "Trusted across Larnaca.",
+    "title": "Trusted across Cyprus.",
     "lead": "Real words from the families who bring us their companions.",
     "ratingLabel": "5 out of 5 stars",
+    "source": "Google review",
+    "googleSummary": "Rated 4.9 / 5 from 61 Google reviews",
     "prevLabel": "Previous testimonial",
     "nextLabel": "Next testimonial",
     "items": {
-      "maria": {
-        "name": "Maria K.",
-        "pet": "Owner of Bella",
-        "quote": "The calmest vet visit we've ever had. They explained everything and Bella actually wagged her tail on the way out."
+      "dmitrii": {
+        "name": "Dmitrii Polezhaev",
+        "quote": "The best vet clinic we've visited in Cyprus — and we've been to a lot. The staff is amazing and professional, always helpful and supportive. Highly recommended."
       },
-      "dimitris": {
-        "name": "Dimitris P.",
-        "pet": "Owner of Rocky",
-        "quote": "Called at 2am with an emergency and a doctor answered immediately. They may have saved Rocky's life."
+      "vasilis": {
+        "name": "Vasilis Stefanou",
+        "quote": "We have three cats, all treated excellently. At one point one of them fell so ill he couldn't even stand, and we were considering euthanasia. The doctor and her assistants pushed us to stick with the therapy — and today our cat is alive and well."
       },
-      "elena": {
-        "name": "Elena V.",
-        "pet": "Owner of Miso",
-        "quote": "Genuinely premium — from the space to the follow-up messages. It feels like Apple designed a vet clinic."
+      "stavros": {
+        "name": "Stavros Nicola",
+        "quote": "The most professional vet I have ever visited. They attended to my dog's viper bite in a matter of minutes, acting swiftly and with care. I can't praise them enough — thank you Anna and Daria for saving my dog's life."
       },
-      "yiannis": {
-        "name": "Yiannis M.",
-        "pet": "Owner of Luna",
-        "quote": "Transparent pricing and zero pressure. I finally trust the advice I'm given about my dog."
+      "tina": {
+        "name": "Tina Gustafsson Damianou",
+        "quote": "Absolutely the best vet and grooming service in Cyprus, if not the whole world. Friendly staff, a professional approach, always going the extra mile for my fussy furry pet. Please keep up the good work!"
+      },
+      "kateryna": {
+        "name": "Kateryna Kharchenko",
+        "quote": "I came in with a stray cat in urgent need of help. The team gave a professional diagnosis and promptly treated its wound and dehydration, then explained every next step clearly. It created real trust — and the price-to-quality ratio was excellent."
+      },
+      "inna": {
+        "name": "Inna Waller",
+        "quote": "I have never met a more caring and efficient doctor — someone who truly knows and loves their work — than Anna and her team. Always ready to help in difficult times. I entrust my animals to your professional hands. Thank you, Anna!"
       }
     }
   },
@@ -265,6 +272,8 @@
     "lead": "Tell us a little about your pet and we'll confirm your appointment within one business day.",
     "phoneLabelShort": "Call the clinic",
     "whatsappLabel": "WhatsApp us",
+    "mapTitle": "Map showing Veterinary Clinic Skarinou",
+    "directions": "Get directions",
     "form": {
       "name": "Your name",
       "namePlaceholder": "Maria Georgiou",

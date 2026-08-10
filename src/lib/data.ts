@@ -80,15 +80,14 @@ export const STATS: Stat[] = [
   { key: "emergency", value: 24, suffix: "/7" },
 ];
 
-/** Gallery images with intrinsic aspect ratios for a stable masonry layout. */
-export const GALLERY = [
-  { src: "/cat-dog-hero.png", w: 1690, h: 950, tall: false },
-  { src: "/golden-lambrador.png", w: 1456, h: 1080, tall: true },
-  { src: "/dog-with-green-pullover.png", w: 1440, h: 1080, tall: true },
-  { src: "/vet-examines-dog.cat", w: 1690, h: 950, tall: false },
+export const TESTIMONIAL_KEYS = [
+  "dmitrii",
+  "vasilis",
+  "stavros",
+  "tina",
+  "kateryna",
+  "inna",
 ] as const;
-
-export const TESTIMONIAL_KEYS = ["maria", "dimitris", "elena", "yiannis"] as const;
 
 export const FAQ_KEYS = ["hours", "emergency", "insurance", "firstVisit", "languages", "payment"] as const;
 
